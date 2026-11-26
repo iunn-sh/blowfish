@@ -24,6 +24,13 @@ build:
 
 {{< timeline >}}
 
+{{< timelineItem icon="moon" header="臺灣高等法院115勞上10民事判決" badge="確認僱傭關係存在等" subheader="2026.10.20" >}}
+<ol>
+  <li>上訴駁回。</li>
+  <li>第二審訴訟費用由上訴人負擔。</li>
+</ol>
+{{< /timelineItem >}}
+
 {{< timelineItem icon="cloud" header="臺灣高等法院115勞抗15民事裁定" badge="定暫時狀態處分" subheader="2026.04.30" >}}
 <ol>
   <li>抗告駁回。</li>
